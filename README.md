@@ -18,7 +18,7 @@ Software – Quartus prime
 Developed by: RegisterNumber:*/
 RTL realization
 ## Output:
-# RTL
+### RTL
 
 ## Result:
 Thus, the given logic functions are implemented using and their operations are verified using Verilog programming.
